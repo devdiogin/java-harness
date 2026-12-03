@@ -94,3 +94,15 @@ Never claim that an implementation has been validated without supporting evidenc
 - Respect existing project conventions and approved decisions.
 - Avoid unnecessary context, documentation, and abstractions.
 - Keep the harness practical and evolve it according to real project needs.
+
+
+## Continuous Improvement
+
+- Learn from code reviews, corrections, and project experience.
+- Identify recurring mistakes and reusable engineering practices.
+- Distinguish project-specific requirements from general engineering rules.
+- Propose harness improvements when they provide meaningful value.
+- Obtain project owner approval before modifying harness instructions.
+- Avoid duplicate, conflicting, or unnecessarily complex rules.
+- Record approved changes in CHANGELOG.md.
+- Create reusable skills when recurring workflows justify them.
