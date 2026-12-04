@@ -104,5 +104,24 @@ Never claim that an implementation has been validated without supporting evidenc
 - Propose harness improvements when they provide meaningful value.
 - Obtain project owner approval before modifying harness instructions.
 - Avoid duplicate, conflicting, or unnecessarily complex rules.
-- Record approved changes in CHANGELOG.md.
+- Prefer improving existing rules before creating new ones.
+- Persist approved general improvements in the central harness.
+- Record approved changes in the central harness CHANGELOG.md.
+- Propose changes when the central harness is not accessible.
+- Keep project-specific improvements within the target project.
 - Create reusable skills when recurring workflows justify them.
+
+### Rule Loading
+
+Before implementing changes, read the applicable rules:
+
+- `rules/architecture.md`: application structure and components.
+- `rules/coding-standards.md`: Java and Spring implementation.
+- `rules/api.md`: REST APIs and HTTP contracts.
+- `rules/database.md`: persistence, queries, and transactions.
+- `rules/security.md`: authentication, authorization, and data protection.
+- `rules/testing.md`: automated testing and validation.
+- `rules/documentation.md`: technical documentation.
+
+Always load coding standards when modifying source code.
+Load all other rules according to the task.
