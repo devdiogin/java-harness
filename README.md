@@ -20,7 +20,7 @@ real-world development experience and human feedback.
 ## Scope
 
 - Java and Spring development
-- Layered Architecture and Package by Feature
+- Layered Architecture with Package by Layer
 - REST API design and implementation
 - Business logic implementation
 - Database modeling and persistence

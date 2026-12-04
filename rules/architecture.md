@@ -12,7 +12,7 @@ solutions over unnecessary complexity.
 ## Architectural Style
 
 - Adopt Layered Architecture as the default architectural style.
-- Organize application code using Package by Feature.
+- Organize application code using Package by Layer.
 - Maintain clear separation between presentation, business,
   and persistence layers.
 - Follow the dependency flow: Controller -> Service -> Repository.
@@ -65,15 +65,15 @@ solutions over unnecessary complexity.
 - Isolate external contracts and implementation details.
 - Coordinate integrations through application services.
 
-## Feature Organization
+## Package Organization
 
-- Group related components by business feature.
-- Create packages and components only when necessary.
-- Keep feature responsibilities explicit.
-- Prefer communication between features through well-defined
-  service contracts.
-- Avoid direct access to another feature's repositories.
-- Place genuinely reusable components in shared packages.
+- Group components that share a technical responsibility in the same package
+  across business capabilities.
+- Use these package names as applicable: `controller`, `service`, `repository`,
+  `entity`, `dto`, `mapper`, `exception`, `config`, `security`, `integration`, and
+  `enums`.
+- Create packages and components only when needed. Create subpackages only
+  when they improve organization.
 - Avoid generic utility packages without clear responsibilities.
 
 ## Dependency Management

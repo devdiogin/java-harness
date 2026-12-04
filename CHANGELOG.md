@@ -9,6 +9,12 @@ adopts Semantic Versioning.
 
 ## [Unreleased]
 
+### Changed
+
+- Adopt Package by Layer to group components by technical responsibility while
+  retaining Layered Architecture and the Controller -> Service -> Repository
+  dependency flow.
+
 ## [0.1.0] - 2026-12-04
 
 ### Added
